@@ -19,9 +19,5 @@ python3 {baseDir}/scripts/tts.py [text] [outpu_path] [lang (optional)]
 
 - **Arguments**:
   - `text`: The text to speak.
-  - `output_path`: Path to save the wav/opus file. (use .opus for Telegram compatibility)
+  - `output_path`: Path to save the wav file.
   - `lang`: Language code (`zh`, `ja`). Defaults to `zh` for Chinese + English, `ja` for Japanese.
-
-### Delivery
-
-Always use the `message` tool with `action: send` and the `filePath` returned by the script (marked with `MEDIA:`) to deliver the audio to the user.
